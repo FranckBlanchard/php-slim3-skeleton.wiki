@@ -1,4 +1,4 @@
-Welcome to the php-slim3-skeleton wiki!
+# Bienvenue sur le wiki de php-slim3-skeleton!
 
-# Installation
-# Configuration
+## Installation
+## Configuration
